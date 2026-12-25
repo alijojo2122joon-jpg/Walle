@@ -1,0 +1,252 @@
+{
+  "versionCode": 18,
+  "versionName": "5.2",
+  "size": 31715662,
+  "sha256": "58d43d84d3c318703306fa5ad760c1dff1b926f41cbf14aa24c1aa76c061e1a2",
+  "parts": [
+    {
+      "path": "releases/v18/part-000.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-001.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-002.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-003.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-004.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-005.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-006.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-007.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-008.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-009.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-010.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-011.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-012.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-013.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-014.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-015.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-016.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-017.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-018.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-019.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-020.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-021.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-022.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-023.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-024.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-025.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-026.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-027.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-028.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-029.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-030.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-031.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-032.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-033.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-034.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-035.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-036.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-037.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-038.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-039.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-040.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-041.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-042.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-043.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-044.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-045.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-046.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-047.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-048.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-049.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-050.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-051.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-052.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-053.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-054.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-055.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-056.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-057.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-058.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-059.bin",
+      "size": 524288
+    },
+    {
+      "path": "releases/v18/part-060.bin",
+      "size": 258382
+    }
+  ]
+}
